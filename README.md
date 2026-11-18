@@ -15,7 +15,7 @@ send feedback to any other service by providing your own implementation of a cer
 ### System profile report
 The form's UI includes a checkbox which allows the user to attach a text file to their support request 
 which contains information about the user's machine. This report includes a list of software and hardware specs,
-recent console logs and preferences (NSUserDefaults) of your application.
+recent console logs, which can contain file names and paths, and preferences (NSUserDefaults) of your application.
 
 ### Customizable UI
 If the default look of the form doesn't quite suit your needs, you may easily customize any text, 
